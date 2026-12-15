@@ -258,9 +258,9 @@ function Dashboard({ email }: { email: string }) {
 function Logo() {
   return (
     <svg className="logo" viewBox="0 0 48 48" width="36" height="36" role="img" aria-label="Logo MinhaSaúde">
-      <rect width="48" height="48" rx="14" fill="#6a57e6" />
+      <rect width="48" height="48" rx="14" fill="#0b6b8a" />
       <path d="M24 38 C10 28 8 18 14 13.5 C18 10.5 22.5 12 24 16 C25.5 12 30 10.5 34 13.5 C40 18 38 28 24 38Z" fill="#fff" />
-      <path d="M9 24h8l3-6 4 11 3-8 2 3h10" fill="none" stroke="#b13fa3" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M9 24h8l3-6 4 11 3-8 2 3h10" fill="none" stroke="#0f7a55" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   )
 }
